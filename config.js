@@ -3,7 +3,7 @@
 export default {
   "origin": "https://james-miller-blog.github.io",
   "rpId": "james-miller-blog.github.io",
-  "credentialId": null,
+  "credentialId": "N0ZCMEJBQTktMEY0RS00QkQ0LThFMzMtQ0IxRTA0Q0VDNzVD",
   "allowedRepos": [
     "JamesMillerBlog/agent-tools",
     "JamesMillerBlog/blog"
